@@ -1,0 +1,13 @@
+# Package traits — gmp
+# Arbitrary precision math; tight inner loops for multiply/divide.
+# Assembly disabled for initial SPARC safety; pure C fallback.
+workload_profileable=yes
+loop_heavy=yes
+threads_self_managed=no
+alias_clean=yes
+alignment_clean=yes
+strict_fp=no
+mp_candidate=no
+large_locality_sensitive=yes
+vis_beneficial=yes
+expected_outputs=headers,library,data

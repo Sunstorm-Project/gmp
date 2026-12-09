@@ -1,7 +1,7 @@
 PKG_CODE="SSTgmp"
 VERSION="6.3.0"
 URL="https://ftpmirror.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz"
-SHA256=""
+SHA256="a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898"
 
 build_gmp() {
     banner "Building: gmp ${VERSION}"
